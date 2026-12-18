@@ -1,8 +1,9 @@
 {
-  "name": "light-royale",
+  "name": "light-wars-web",
   "version": "1.0.0",
-  "description": "LIGHT ROYALE - camera-based multiplayer battle royale (no ARCore)",
+  "description": "LIGHT WARS WEB - camera-based laser tag party game for the browser (Express + Socket.io)",
   "main": "server.js",
+  "private": true,
   "scripts": {
     "start": "node server.js"
   },
